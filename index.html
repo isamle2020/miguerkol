@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome Back – Sign In</title>
+  <link rel="stylesheet" href="color.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- LÁMPARA -->
+    <div class="lamp-side">
+      <div class="lamp" id="lamp">
+        <div class="shade"><div class="shade-inner"></div></div>
+        <div class="bulb" id="bulb"></div>
+        <div class="pole"></div>
+
+        <div class="pull-cord" id="pullCord" title="Jala el cordón">
+          <div class="cord-line"></div>
+          <div class="cord-handle"></div>
+        </div>
+
+        <div class="base"></div>
+        <div class="light-cone"></div>
+      </div>
+      <p class="hint" id="hint">↓ Haz clic en el cordón o en la lámpara</p>
+    </div>
+
+    <!-- FORMULARIO -->
+    <div class="form-side" id="formSide">
+      <div class="login-card">
+        <h1>Welcome Back</h1>
+        <p class="subtitle">Sign in to continue to your dashboard</p>
+
+        <form id="loginForm" autocomplete="off">
+          <div class="input-group">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Username or Email" required />
+          </div>
+
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Password" required />
+            <button type="button" class="toggle-password" id="togglePassword">
+              <i class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+
+          <button type="submit" class="btn-signin">Sign In</button>
+        </form>
+
+        <div class="divider"><span>OR CONTINUE WITH</span></div>
+
+        <div class="social-buttons">
+          <button type="button" class="btn-social" id="googleBtn">
+            <i class="fa-brands fa-google"></i> Google
+          </button>
+          <button type="button" class="btn-social" id="githubBtn">
+            <i class="fa-brands fa-github"></i> GitHub
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="accion.js"></script>
+</body>
+</html>
